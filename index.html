@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-Hant-HK" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="從1871到1923，學習第一次世界大戰前後法國的政治、社會、外交與重建。">
+  <meta name="theme-color" content="#121110">
+  <title>一戰前後的法國｜歷史學習站</title>
+  <link rel="stylesheet" href="./experience.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="回到首頁">
+        <span class="brand-mark">FR</span>
+        <span class="brand-name">歷史學習站<small>FRANCE · 1871—1923</small></span>
+      </a>
+      <nav class="top-links" id="main-menu" aria-label="主導覽">
+        <a href="#overview">課程概覽</a>
+        <a href="#before">戰前法國</a>
+        <a href="#war">全面戰爭</a>
+        <a href="#after">戰後重建</a>
+        <a href="#quiz">測驗</a>
+      </nav>
+      <div class="top-actions">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="打開導覽選單" aria-expanded="false" aria-controls="main-menu"><span aria-hidden="true">☰</span></button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切換至淺色模式" aria-pressed="true">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <nav class="sticky-nav" aria-label="課程章節">
+    <div class="wrap subnav-row">
+      <span class="subnav-title">法國 · 1871—1923</span>
+      <div class="sticky-nav-inner">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <a href="#overview">導讀</a>
+        <a href="#signals">關鍵數字</a>
+        <a href="#before">戰前</a>
+        <a href="#alliances">外交</a>
+        <a href="#war">戰爭</a>
+        <a href="#after">戰後</a>
+        <a href="#continuity">結論</a>
+        <a class="nav-quiz" href="#quiz">15 題測驗</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">歷史專題 · 約 8 分鐘</p>
+        <h1 id="hero-title">一戰前後的法國</h1>
+        <p class="hero-lede">從第三共和國的磨合，到全面戰爭的動員與創傷，再到凡爾賽後的重建。沿著時間線，看清法國經歷了什麼，又有哪些舊秩序留了下來。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#overview">開始學習 <span aria-hidden="true">→</span></a>
+          <a class="button button-quiet" href="#quiz">直接挑戰 15 題</a>
+        </div>
+        <p class="hero-note">依據影片中的字幕與畫面整理 · 1871—1923</p>
+      </div>
+    </div>
+    <figure class="hero-image">
+      <img src="./prewar-industry.jpg" alt="法國鄉村與工業區並置的歷史場景，呈現農業和工業並存的景象" fetchpriority="high">
+      <figcaption>戰前法國：農業、工業與貿易共同支撐國家實力。</figcaption>
+    </figure>
+    <div class="wrap">
+      <div class="hero-timeline" aria-label="歷史時間線">
+        <span><strong>1871</strong>戰後秩序與共和國</span>
+        <span><strong>1914</strong>全面戰爭開始</span>
+        <span><strong>1918</strong>停戰與重建</span>
+        <span><strong>1923</strong>戰後觀察終點</span>
+      </div>
+    </div>
+  </section>
+
+  <aside class="progress-panel wrap" aria-label="課程學習進度">
+    <div class="progress-panel-copy">
+      <span class="eyebrow">你的學習旅程</span>
+      <strong id="progress-count">0 / 6 章</strong>
+    </div>
+    <div class="progress-panel-meter">
+      <div class="progress-track" id="course-progress" role="progressbar" aria-label="已閱讀章節" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+        <span id="course-progress-bar"></span>
+      </div>
+      <p id="progress-caption">讀到每個章節時，這裡會自動記下進度。</p>
+    </div>
+    <button class="progress-reset" id="reset-progress" type="button">重設</button>
+  </aside>
+
+  <main>
+    <section class="signals-section" id="signals" aria-labelledby="signals-title">
+      <div class="wrap">
+        <div class="signals-heading" data-reveal>
+          <p class="eyebrow">三個數字 · 一條歷史主線</p>
+          <h2 id="signals-title">從備戰，到全面戰爭，再到不安的和平。</h2>
+          <p>先記住這三個刻度，再沿著課程看清它們背後的原因與代價。</p>
+        </div>
+        <div class="signals-grid">
+          <article class="signal-stat" data-reveal>
+            <span class="signal-context">1913 · 軍事準備</span>
+            <div class="signal-number">3<small>年</small></div>
+            <h3>義務兵役</h3>
+            <p>法國延長服役期限，試圖回應與德國之間的安全壓力。</p>
+          </article>
+          <article class="signal-stat signal-stat-feature" data-reveal>
+            <span class="signal-context">1914—1918 · 全面戰爭</span>
+            <div class="signal-number">4<small>年</small></div>
+            <h3>國家與社會被動員</h3>
+            <p>戰火重創北部與東部，傷亡與破壞改變了日常生活。</p>
+          </article>
+          <article class="signal-stat" data-reveal>
+            <span class="signal-context">1919 · 凡爾賽安排</span>
+            <div class="signal-number signal-year">1919</div>
+            <h3>勝利並未帶來安心</h3>
+            <p>法國收回阿爾薩斯—洛林並爭取安全保障，戰後不安仍然存在。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="wrap overview">
+        <div>
+          <div class="section-heading">
+            <p class="eyebrow">01 · 先看全貌</p>
+            <h2>戰爭是轉折，<br>歷史也有延續。</h2>
+            <p>這段歷史不只是一場戰爭。法國在戰前已建立共和制度、發展經濟並尋求安全；戰後則要面對重建、財政壓力與社會創傷。</p>
+          </div>
+          <aside class="overview-aside">
+            <h3>學完你會知道</h3>
+            <p>把政治、經濟、社會和外交放進同一條時間線，理解大戰如何改變法國，也能分辨哪些結構繼續存在。</p>
+            <div class="learning-goals">
+              <div class="learning-goal"><b>01</b><span>説出戰前共和國的特點與矛盾</span></div>
+              <div class="learning-goal"><b>02</b><span>解釋法國結盟、備戰與戰後求安全的原因</span></div>
+              <div class="learning-goal"><b>03</b><span>區分戰爭帶來的變化與制度上的延續</span></div>
+            </div>
+          </aside>
+        </div>
+        <div class="timeline" aria-label="課程關鍵年份">
+          <a class="timeline-item" href="#before"><time>1871</time><h3>共和國逐步鞏固</h3><p>第三共和國在戰後發展，失去阿爾薩斯—洛林也影響對德關係。</p></a>
+          <a class="timeline-item" href="#alliances"><time>1892—1907</time><h3>尋找外交夥伴</h3><p>法俄結盟、英法協約等安排讓法國與夥伴靠近。</p></a>
+          <a class="timeline-item" href="#alliances"><time>1913</time><h3>延長兵役</h3><p>法國把義務兵役延長到三年，以加強軍事準備。</p></a>
+          <a class="timeline-item" href="#war"><time>1914—1918</time><h3>全面戰爭</h3><p>國家與社會被動員，法國北部和東部遭受嚴重破壞。</p></a>
+          <a class="timeline-item" href="#after"><time>1919</time><h3>巴黎和會與條約</h3><p>法國收回失地並爭取安全保障，歐洲和平仍伴隨不安。</p></a>
+          <a class="timeline-item" href="#continuity"><time>1918—1923</time><h3>重建與延續</h3><p>財政、生產和人口承受壓力，共和制度與社會等級仍在。</p></a>
+        </div>
+        <div class="glossary" aria-label="關鍵詞語">
+          <div class="glossary-intro"><span class="eyebrow">先弄懂三個詞</span><h3>讀懂歷史的語言</h3><p>點開詞語，快速理解本課反覆出現的概念。</p></div>
+          <details class="term-card"><summary><span>01</span><strong>第三共和國</strong><i aria-hidden="true">＋</i></summary><p>1870 年建立的共和政體。議會與政黨在政治生活中發揮核心作用；本課重點是它如何在戰前逐步鞏固，並在戰後延續。</p></details>
+          <details class="term-card"><summary><span>02</span><strong>協約國</strong><i aria-hidden="true">＋</i></summary><p>法國、英國和俄國逐漸形成的合作關係。它回應了法國對德國的安全憂慮，但不代表三國所有目標完全相同。</p></details>
+          <details class="term-card"><summary><span>03</span><strong>全面戰爭</strong><i aria-hidden="true">＋</i></summary><p>戰爭影響不只限於前線，也動員國家資源、工業與整個社會；法國北部和東部因此承受嚴重破壞。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-band" id="before">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">02 · 1871—1914</p>
+          <h2>戰前法國：發展中的共和國</h2>
+          <p>第三共和國逐步站穩腳跟。法國有農業基礎、多樣工業和殖民貿易，但政治摩擦、地區差異和性別不平等依然明顯。</p>
+        </div>
+        <div class="filter-row">
+          <div class="filter-controls">
+            <span class="filter-label">按主題瀏覽</span>
+            <div class="segment-control" id="topic-filter" role="group" aria-label="篩選戰前法國主題">
+              <span class="segment-indicator" aria-hidden="true"></span>
+              <button class="segment-button" type="button" data-filter="all" aria-pressed="true">全部</button>
+              <button class="segment-button" type="button" data-filter="politics" aria-pressed="false">政治</button>
+              <button class="segment-button" type="button" data-filter="economy" aria-pressed="false">經濟</button>
+              <button class="segment-button" type="button" data-filter="society" aria-pressed="false">社會</button>
+            </div>
+          </div>
+          <div class="carousel-controls" role="group" aria-label="瀏覽戰前主題卡片">
+            <button class="carousel-button" id="before-prev" type="button" aria-label="上一張主題卡片" disabled>←</button>
+            <button class="carousel-button" id="before-next" type="button" aria-label="下一張主題卡片">→</button>
+          </div>
+        </div>
+        <div class="card-grid" id="before-cards" role="region" aria-label="戰前主題卡片，可橫向滾動" tabindex="0">
+          <article class="content-card" data-topic="politics">
+            <span class="card-index">A</span>
+            <h3>共和制度，持續磨合</h3>
+            <p>議會與政黨是政治核心。政府更替頻繁，宗教和政治衝突持續存在，說明共和制度仍在磨合。</p>
+            <div class="factline"><span class="tag">議會政治</span><span class="tag">政府更替</span><span class="tag">政治衝突</span></div>
+          </article>
+          <article class="content-card" data-topic="economy">
+            <span class="card-index">B</span>
+            <h3>農業、工業與貿易並存</h3>
+            <p>農業仍然重要，工業門類多，殖民貿易也支撐法國的經濟實力；但部分工業領域落後於德國。</p>
+            <div class="factline"><span class="tag">農業基礎</span><span class="tag">多元工業</span><span class="tag">殖民貿易</span></div>
+          </article>
+          <article class="content-card" data-topic="society">
+            <span class="card-index">C</span>
+            <h3>繁榮之下，差異仍在</h3>
+            <p>人口增長較慢，城鄉與地區差距、社會等級繼續存在。女性被排除在全國選舉之外，政治平等尚未實現。</p>
+            <div class="factline"><span class="tag">人口增長緩慢</span><span class="tag">社會差異</span><span class="tag">性別不平等</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="alliances">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">03 · 外交與備戰</p>
+          <h2>安全焦慮推動結盟</h2>
+          <p>1871 年失去阿爾薩斯—洛林，加深法國對德國的不信任。外交夥伴關係與軍隊準備，都是法國爭取安全的辦法。</p>
+        </div>
+        <div class="alliance-panel">
+          <div>
+            <h3>從孤立擔憂，走向夥伴關係</h3>
+            <p>法俄結盟與英法協約，讓法國逐漸接近英國和俄國。影片將這段關係概括為對德國安全壓力的回應。</p>
+          </div>
+          <div class="alliance-map" aria-label="法國與英國、俄國建立夥伴關係">
+            <div class="country-stack">
+              <div class="country"><i class="country-dot"></i>英國 · 1904</div>
+              <div class="country"><i class="country-dot"></i>俄國 · 1892—1894</div>
+            </div>
+            <div class="france-node">法國</div>
+            <div class="country-stack">
+              <div class="country"><i class="country-dot"></i>英法協約</div>
+              <div class="country"><i class="country-dot"></i>法俄同盟</div>
+            </div>
+            <p class="alliance-caption">1907 年，法、英、俄關係進一步靠近，形成協約國陣營的重要基礎。</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-number">3 年</span>
+          <p><strong>1913 · 義務兵役延長</strong>法國把兵役期限延長至三年，強化軍事準備，以應對來自德國的威脅。</p>
+        </div>
+        <div class="causal-chain" aria-label="法國戰前安全政策的因果鏈">
+          <div class="causal-step" data-reveal>
+            <span>起點 · 1871</span>
+            <h3>失去邊境領土</h3>
+            <p>阿爾薩斯—洛林的失去，讓法國對德關係長期帶着不信任。</p>
+          </div>
+          <span class="causal-arrow" aria-hidden="true">→</span>
+          <div class="causal-step" data-reveal>
+            <span>回應 · 1892—1907</span>
+            <h3>建立外交夥伴</h3>
+            <p>法俄同盟與英法協約，逐步把法國帶入協約國關係網絡。</p>
+          </div>
+          <span class="causal-arrow" aria-hidden="true">→</span>
+          <div class="causal-step" data-reveal>
+            <span>準備 · 1913</span>
+            <h3>加強軍事動員</h3>
+            <p>三年兵役是安全焦慮轉化為國家政策的具體表現。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="war-section" id="war">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">04 · 1914—1918</p>
+          <h2>一場全面戰爭，動員國家與社會</h2>
+          <p>戰爭不只發生在戰場。國家需要投入資源，社會生活也被捲入；戰火尤其重創法國北部和東部。</p>
+        </div>
+        <div class="war-grid">
+          <article class="war-feature">
+            <img class="war-photo" src="./war-reconstruction.jpg" alt="戰後法國北部街道與工廠廢墟，居民正在清理瓦礫、重建家園" loading="lazy">
+            <div class="war-feature-copy">
+              <span class="big-date">1914—1918</span>
+              <h3>戰場之外，整個社會也在承受戰爭</h3>
+              <p>工廠、交通、農田和城鎮受損；大規模傷亡讓家庭結構與日常生活發生持久變化。</p>
+            </div>
+          </article>
+          <div class="war-notes">
+            <article class="war-note">
+              <span class="note-number">01 / 破壞</span>
+              <h3>北部與東部受創最重</h3>
+              <p>礦區、工廠、交通設施與農業土地遭到破壞，戰後修復成為迫切任務。</p>
+            </article>
+            <article class="war-note">
+              <span class="note-number">02 / 人口</span>
+              <h3>傷亡改變家庭與社會</h3>
+              <p>死亡、受傷、傷殘與寡婦家庭讓社會長期承受人口和照護壓力。</p>
+            </article>
+            <article class="war-note">
+              <span class="note-number">03 / 勞動</span>
+              <h3>女性參與勞動，平等仍緩慢</h3>
+              <p>女性在戰爭期間承擔更多工作，但戰後的政治平等進展並不快。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="after">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">05 · 1918—1923</p>
+          <h2>凡爾賽之後：勝利與不安並存</h2>
+          <p>法國收復失地，也爭取限制德國的軍事能力；但條約沒有消除法國對未來安全的擔憂，重建的代價仍很沉重。</p>
+        </div>
+        <div class="rebuild-grid">
+          <article class="rebuild-card"><span class="symbol">01</span><h3>修復生產與交通</h3><p>北部和東部的礦區、工廠、城鎮及農地受損。生產下降，使重建成為戰後經濟的中心任務。</p></article>
+          <article class="rebuild-card"><span class="symbol">02</span><h3>財政壓力加重</h3><p>通貨膨脹、戰爭債務和重建支出共同壓迫財政，法國要求德國支付賠款。</p></article>
+          <article class="rebuild-card"><span class="symbol">03</span><h3>社會善後持續</h3><p>第三共和國延續下來，但政府還要處理退伍軍人、社會矛盾與國家重建。</p></article>
+        </div>
+        <div class="peace-line">
+          <div class="treaty-year">1919</div>
+          <p><strong>《凡爾賽條約》：</strong>法國收回阿爾薩斯—洛林，條約限制德國軍隊並規定萊茵蘭非軍事化。法國的安全訴求部分得到回應，但勝利沒有完全消除不安。</p>
+        </div>
+        <div class="peace-line alt">
+          <div class="treaty-year">巴黎和會</div>
+          <p>克列孟梭希望保障法國安全並爭取賠款；英國和美國對戰後安排有不同考慮。共同談判並不代表各方訴求完全一致。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-band" id="continuity">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">06 · 覆盤主線</p>
+          <h2>哪些改變了，哪些延續了？</h2>
+          <p>把戰前和戰後放在一起比較，最重要的不是背下一串年份，而是看出變化和延續同時發生。</p>
+        </div>
+        <div class="compare" aria-label="戰前和戰後法國比較">
+          <div class="compare-column">
+            <h3>1871—1914 · 戰前</h3>
+            <div class="compare-row"><b>政治</b><p>第三共和國發展；議會政治與政府更替並存。</p></div>
+            <div class="compare-row"><b>經濟</b><p>農業與工業並行，殖民貿易支撐實力，部分工業落後德國。</p></div>
+            <div class="compare-row"><b>社會</b><p>人口增長緩慢，社會等級與性別不平等持續。</p></div>
+            <div class="compare-row"><b>安全</b><p>失去阿爾薩斯—洛林後對德不信任；結盟並延長兵役。</p></div>
+          </div>
+          <div class="compare-column">
+            <h3>1918—1923 · 戰後</h3>
+            <div class="compare-row"><b>政治</b><p>第三共和國延續；政府面對更多重建與善後壓力。</p></div>
+            <div class="compare-row"><b>經濟</b><p>戰區破壞、生產下滑、債務與通脹增加重建負擔。</p></div>
+            <div class="compare-row"><b>社會</b><p>巨大傷亡和家庭創傷留下長期影響，平等進展緩慢。</p></div>
+            <div class="compare-row"><b>安全</b><p>收回阿爾薩斯—洛林並限制德國軍力，但不安仍在。</p></div>
+          </div>
+        </div>
+        <div class="thesis">
+          <p><strong>核心結論：一場歷史轉折，一段制度延續。</strong>第一次世界大戰深刻改變了法國的經濟、人口與安全環境；但第三共和國和許多社會等級關係仍然存在。所以它是重大轉折，卻不是徹底的社會革命。</p>
+          <span class="thesis-mark" aria-hidden="true">1871<br>—<br>1923</span>
+        </div>
+        <div class="recall-check">
+          <div class="recall-heading"><span class="eyebrow">考前 60 秒 · 主動回想</span><h3>試着先回答，再揭開提示。</h3><p>不用背原句；能用自己的話說清楚因果，就代表你掌握了主線。</p></div>
+          <div class="recall-list">
+            <details><summary><span>01</span>法國為什麼在戰前尋找盟友並延長兵役？<i aria-hidden="true">＋</i></summary><p>1871 年失去阿爾薩斯—洛林後，法國對德國長期不信任；結盟和延長兵役都是爭取安全的回應。</p></details>
+            <details><summary><span>02</span>為什麼第一次世界大戰是「全面」戰爭？<i aria-hidden="true">＋</i></summary><p>它動員的不只是軍隊，也包括工業、生產、交通和家庭生活；法國北部與東部的破壞更把戰場影響留在社會之中。</p></details>
+            <details><summary><span>03</span>戰後法國有哪些變化，又有哪些延續？<i aria-hidden="true">＋</i></summary><p>經濟、人口和安全環境遭到深刻改變；第三共和國與許多社會等級關係則繼續存在。</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="wrap">
+        <div class="quiz-shell">
+          <div class="quiz-head">
+            <div>
+              <p class="eyebrow">最終挑戰 · 15 題</p>
+              <h2>檢驗你讀懂了多少</h2>
+              <p>每題選一個答案。提交後會看到簡短解釋；完成後查看總分、評價與逐題回顧。</p>
+            </div>
+            <div class="score-badge" id="best-score">最高分：尚未挑戰</div>
+          </div>
+          <div class="quiz-body" id="quiz-stage">
+            <div class="quiz-start">
+              <div>
+                <h3>準備好沿著時間線回顧了嗎？</h3>
+                <p>題目涵蓋戰前共和國、經濟與社會、聯盟和兵役、戰爭破壞、凡爾賽條約以及“變化與延續”的核心結論。每題 1 分，共 15 分。</p>
+                <div class="quiz-actions"><button class="quiz-button" id="start-quiz" type="button">開始測驗 <span aria-hidden="true">→</span></button></div>
+              </div>
+              <div class="quiz-stat"><strong>15</strong><span>道選擇題</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="quiz-live" id="quiz-live" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer-inner">
+      <span>一戰前後的法國 · 1871—1923</span>
+      <span>本課程根據你提供的影片字幕與畫面整理。學習時留意因果、變化與延續。</span>
+    </div>
+  </footer>
+
+  <script>
+    const questions = [
+      {
+        question: "1871—1914 年間，哪些因素共同支撐法國的經濟實力？",
+        options: ["農業、不同門類的工業與殖民貿易", "只有重工業和軍火出口", "石油出口與汽車工業", "戰後賠款與重建支出"],
+        answer: 0,
+        explanation: "影片強調農業仍然重要，法國擁有多樣工業，殖民貿易也支撐經濟實力。"
+      },
+      {
+        question: "戰前第三共和國的政治生活有什麼特點？",
+        options: ["國王直接任命政府且沒有議會", "議會與政黨發揮核心作用，政府更替較頻繁", "軍隊長期接管政府", "所有政治衝突都已消失"],
+        answer: 1,
+        explanation: "議會和政黨是制度核心，但宗教、政治衝突仍在，政府也經常更替。"
+      },
+      {
+        question: "影片提到戰前法國社會的哪一項不平等？",
+        options: ["女性已普遍擁有全國選舉權", "地區差異已經完全消失", "女性被排除在全國選舉之外", "人口增長速度超過所有鄰國"],
+        answer: 2,
+        explanation: "影片指出女性仍被排除在全國選舉之外，性別平等進展有限。"
+      },
+      {
+        question: "法國與德國之間的不信任，和哪一件事密切相關？",
+        options: ["1871 年失去阿爾薩斯—洛林", "1919 年法國收回巴黎", "1904 年英國退出歐洲", "1923 年法國放棄共和國"],
+        answer: 0,
+        explanation: "1871 年失去阿爾薩斯—洛林，加深了法國對德國的不信任。"
+      },
+      {
+        question: "法俄同盟與英法協約對法國有什麼意義？",
+        options: ["讓法國放棄所有軍事準備", "使法國逐漸與英國、俄國靠近", "立即結束歐洲所有衝突", "把法國從議會制改為君主制"],
+        answer: 1,
+        explanation: "這些關係讓法國與英國、俄國建立夥伴聯繫，回應安全壓力。"
+      },
+      {
+        question: "1913 年法國把義務兵役延長到三年，主要目的是什麼？",
+        options: ["減少軍隊規模", "為應對德國威脅加強軍事準備", "推動殖民地獨立", "償還戰爭賠款"],
+        answer: 1,
+        explanation: "影片把三年兵役與面對德國威脅、加強軍事準備聯繫起來。"
+      },
+      {
+        question: "影片如何描述 1914—1918 年的戰爭？",
+        options: ["隻影響前線士兵的局部衝突", "動員國家與社會的全面戰爭", "一場沒有經濟影響的外交爭端", "只發生在法國海外殖民地"],
+        answer: 1,
+        explanation: "戰爭動員了國家和社會，影響超過戰場本身。"
+      },
+      {
+        question: "法國本土哪些地區在戰爭中尤其遭到破壞？",
+        options: ["北部和東部", "只有南部海岸", "只有巴黎市中心", "西部島嶼地區"],
+        answer: 0,
+        explanation: "影片指出戰火尤其重創法國北部與東部。"
+      },
+      {
+        question: "哪一組最能說明戰爭對法國社會的長期人口影響？",
+        options: ["死亡、傷殘、受傷與寡婦家庭", "人口快速增長且沒有家庭創傷", "所有人都遷往海外", "城鄉差異立即消失"],
+        answer: 0,
+        explanation: "死亡、傷員、傷殘者和寡婦家庭持續影響社會。"
+      },
+      {
+        question: "關於女性與戰後平等，影片表達了什麼？",
+        options: ["女性沒有參與勞動", "女性參與了勞動，但政治平等進展緩慢", "女性立即獲得完全平等", "女性只在戰後才開始工作"],
+        answer: 1,
+        explanation: "影片提到女性在戰爭期間勞動增加，但政治平等並沒有快速實現。"
+      },
+      {
+        question: "凡爾賽安排帶給法國的哪項結果是正確的？",
+        options: ["法國收回阿爾薩斯—洛林，德國軍力受到限制", "法國失去阿爾薩斯—洛林，德國獲得更多領土", "德國軍隊獲准長期駐紮萊茵蘭", "條約讓歐洲安全問題徹底消失"],
+        answer: 0,
+        explanation: "法國收回阿爾薩斯—洛林；條約限制德國軍隊，並規定萊茵蘭非軍事化。"
+      },
+      {
+        question: "為什麼戰後法國仍然感到不安？",
+        options: ["條約沒有消除所有安全擔憂", "法國不再有任何外交夥伴", "共和國立刻被廢除", "所有重建工作已在 1919 年結束"],
+        answer: 0,
+        explanation: "即使法國收回失地並爭取到軍事限制，條約仍沒有徹底消除安全焦慮。"
+      },
+      {
+        question: "通貨膨脹、戰爭債務和重建支出共同造成了什麼？",
+        options: ["財政壓力加重，法國要求德國支付賠款", "法國不再需要修復基礎設施", "農業生產自動恢復到戰前水平", "議會與政黨停止運作"],
+        answer: 0,
+        explanation: "這幾項開支與通脹壓迫財政，也成為法國要求賠款的背景。"
+      },
+      {
+        question: "巴黎和會期間，法國的主要訴求之一是什麼？",
+        options: ["保障法國安全並爭取賠款", "取消所有國際談判", "恢復法國君主制", "讓英國承擔全部重建工作"],
+        answer: 0,
+        explanation: "影片指出克列孟梭希望確保法國安全並爭取賠款，而其他國家訴求並不完全相同。"
+      },
+      {
+        question: "哪一句最能概括 1871—1923 年法國的“變化與延續”？",
+        options: ["戰爭改變了經濟、人口與安全環境，但共和國和社會等級仍延續", "戰爭沒有改變任何方面", "戰後法國徹底取消了共和國與社會等級", "只有外交發生變化，社會和經濟完全不受影響"],
+        answer: 0,
+        explanation: "戰爭是重大轉折，但第三共和國和許多社會等級關係仍然存在。"
+      }
+    ];
+
+    const stage = document.getElementById("quiz-stage");
+    const live = document.getElementById("quiz-live");
+    const letters = ["A", "B", "C", "D"];
+    let currentQuestion = 0;
+    let selectedOption = -1;
+    let checked = false;
+    let answers = [];
+
+    function loadBestScore() {
+      try {
+        const score = localStorage.getItem("france-history-best-score");
+        if (score !== null) document.getElementById("best-score").textContent = "最高分：" + score + " / 15";
+      } catch (error) { /* 本地存儲不可用時仍可正常測驗 */ }
+    }
+
+    function beginQuiz() {
+      currentQuestion = 0;
+      selectedOption = -1;
+      checked = false;
+      answers = [];
+      renderQuestion();
+      live.textContent = "測驗開始，共 15 題。";
+    }
+
+    function renderQuestion() {
+      const item = questions[currentQuestion];
+      const percent = Math.round(((currentQuestion + (checked ? 1 : 0)) / questions.length) * 100);
+      let optionsHTML = "";
+      item.options.forEach(function(option, index) {
+        let stateClass = selectedOption === index ? " selected" : "";
+        if (checked && index === item.answer) stateClass += " correct";
+        if (checked && selectedOption === index && index !== item.answer) stateClass += " incorrect";
+        optionsHTML += '<button class="option' + stateClass + '" type="button" data-option="' + index + '" aria-pressed="' + (selectedOption === index) + '"' + (checked ? " disabled" : "") + '><span class="option-letter">' + letters[index] + '</span><span>' + option + '</span></button>';
+      });
+      let feedback = "";
+      if (checked) {
+        const wasCorrect = selectedOption === item.answer;
+        feedback = '<p class="quiz-feedback ' + (wasCorrect ? "good" : "bad") + '">' +
+          (wasCorrect ? "答對了。 " : "這題還需要複習。 ") + item.explanation + "</p>";
+      } else {
+        feedback = '<p class="quiz-feedback" id="answer-hint">請選擇一個答案，然後提交。</p>';
+      }
+      const actionLabel = checked
+        ? (currentQuestion === questions.length - 1 ? "查看測驗結果" : "下一題")
+        : "提交答案";
+      stage.innerHTML =
+        '<div class="quiz-progress-line" role="progressbar" aria-label="測驗進度" aria-valuemin="0" aria-valuemax="15" aria-valuenow="' + (currentQuestion + (checked ? 1 : 0)) + '"><span style="width:' + percent + '%"></span></div>' +
+        '<div class="question-meta"><span>第 <strong>' + (currentQuestion + 1) + '</strong> / ' + questions.length + ' 題</span><span>每題 1 分</span></div>' +
+        '<h3 class="question-text">' + item.question + '</h3>' +
+        '<div class="options" role="group" aria-label="答案選項">' + optionsHTML + '</div>' +
+        feedback +
+        '<div class="quiz-actions">' +
+          '<button class="quiz-button" id="check-answer" type="button"' + (!checked && selectedOption < 0 ? " disabled" : "") + '>' + actionLabel + '</button>' +
+          '<button class="quiz-button secondary" id="quit-quiz" type="button">退出測驗</button>' +
+        '</div>';
+      stage.querySelectorAll("[data-option]").forEach(function(button) {
+        button.addEventListener("click", function() {
+          if (checked) return;
+          selectedOption = Number(button.dataset.option);
+          renderQuestion();
+          const selected = stage.querySelector('[data-option="' + selectedOption + '"]');
+          if (selected) selected.focus();
+        });
+      });
+      document.getElementById("check-answer").addEventListener("click", function() {
+        if (!checked) {
+          if (selectedOption < 0) {
+            const hint = document.getElementById("answer-hint");
+            if (hint) hint.textContent = "先選擇一個選項，再提交答案。";
+            return;
+          }
+          checked = true;
+          answers[currentQuestion] = { selected: selectedOption, correct: selectedOption === item.answer };
+          renderQuestion();
+          live.textContent = answers[currentQuestion].correct ? "答對了。" : "答案已提交。請閲讀解釋。";
+          document.getElementById("check-answer").focus();
+          return;
+        }
+        if (currentQuestion === questions.length - 1) {
+          renderResults();
+          return;
+        }
+        currentQuestion += 1;
+        selectedOption = -1;
+        checked = false;
+        renderQuestion();
+        live.textContent = "第 " + (currentQuestion + 1) + " 題。";
+        stage.querySelector(".option").focus();
+      });
+      document.getElementById("quit-quiz").addEventListener("click", renderQuizStart);
+    }
+
+    function renderResults() {
+      const score = answers.filter(function(answer) { return answer && answer.correct; }).length;
+      let level, message, advice;
+      if (score <= 5) {
+        level = "重新走一遍時間線";
+        message = "你已經開始熟悉主題。回顧戰前、戰爭和戰後三個階段，再挑戰一次會更容易連起因果。";
+        advice = "建議複習：聯盟與備戰、凡爾賽條約、變化與延續。";
+      } else if (score <= 10) {
+        level = "已經抓住歷史主線";
+        message = "你知道主要事件發生在什麼時候。再留意這些事件之間的原因和結果，就能把知識串得更牢。";
+        advice = "建議複習：為什麼法國結盟與延長兵役，以及戰後財政壓力從何而來。";
+      } else if (score <= 13) {
+        level = "因果脈絡清楚";
+        message = "你能把政治、經濟、社會和安全放在一起理解。檢查錯題中的細節，知識就更完整了。";
+        advice = "建議複習：凡爾賽安排和女性戰後處境。";
+      } else {
+        level = "歷史脈絡掌握得很好";
+        message = "你不僅記住了關鍵年份，也抓住了戰爭帶來的變化與制度延續。";
+        advice = "可以試着用自己的話講一遍：為什麼大戰是轉折，卻沒有變成徹底的社會革命。";
+      }
+      let reviewHTML = "";
+      questions.forEach(function(item, index) {
+        const record = answers[index];
+        const correct = record && record.correct;
+        reviewHTML += '<div class="review-item ' + (correct ? "pass" : "miss") + '"><strong>' + (index + 1) + ". " + (correct ? "答對" : "建議複習") + " · " + item.question + '</strong><span>正確答案：' + letters[item.answer] + "．" + item.options[item.answer] + "</span></div>";
+      });
+      stage.innerHTML =
+        '<div class="result-hero"><div class="result-score">' + score + '<small style="font: .8rem var(--sans); color: var(--muted)"> / 15</small></div><div><p class="eyebrow">測驗完成</p><h3>' + level + '</h3><p>' + message + '</p><p>' + advice + '</p></div></div>' +
+        '<div class="review-list">' + reviewHTML + '</div>' +
+        '<div class="quiz-actions quiz-result-actions"><button class="quiz-button" id="retry-quiz" type="button">再測一次</button><a class="quiz-button secondary" href="#overview" style="display:inline-flex;align-items:center;text-decoration:none">回看課程</a></div>';
+      live.textContent = "測驗完成，得分 " + score + " 分。" + level + "。";
+      try {
+        const previous = Number(localStorage.getItem("france-history-best-score") || 0);
+        if (score > previous) localStorage.setItem("france-history-best-score", String(score));
+        loadBestScore();
+      } catch (error) { /* 本地存儲不可用時仍可查看結果 */ }
+      document.getElementById("retry-quiz").addEventListener("click", beginQuiz);
+    }
+
+    function renderQuizStart() {
+      stage.innerHTML = '<div class="quiz-start"><div><h3>準備好沿著時間線回顧了嗎？</h3><p>15 道選擇題，每題 1 分。你可以在提交後查看解釋，並在完成時回顧所有答案。</p><div class="quiz-actions"><button class="quiz-button" id="start-quiz" type="button">開始測驗 →</button></div></div><div class="quiz-stat"><strong>15</strong><span>道選擇題</span></div></div>';
+      document.getElementById("start-quiz").addEventListener("click", beginQuiz);
+      live.textContent = "已退出測驗。";
+    }
+
+    document.getElementById("start-quiz").addEventListener("click", beginQuiz);
+    loadBestScore();
+
+    const rootElement = document.documentElement;
+    const themeToggle = document.getElementById("theme-toggle");
+    const themeIcon = document.getElementById("theme-icon");
+    const menuToggle = document.getElementById("menu-toggle");
+    const mainMenu = document.getElementById("main-menu");
+
+    function setTheme(theme, save) {
+      const isDark = theme === "dark";
+      rootElement.dataset.theme = isDark ? "dark" : "light";
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+      themeToggle.setAttribute("aria-label", isDark ? "切換到淺色模式" : "切換到深色模式");
+      themeIcon.textContent = isDark ? "☀" : "☾";
+      if (save) {
+        try { localStorage.setItem("france-history-theme", isDark ? "dark" : "light"); }
+        catch (error) { /* 本地存儲不可用時仍可切換主題 */ }
+      }
+    }
+
+    let savedTheme = "dark";
+    try {
+      const storedTheme = localStorage.getItem("france-history-theme");
+      if (storedTheme === "dark" || storedTheme === "light") savedTheme = storedTheme;
+    } catch (error) { /* 預設使用深色模式 */ }
+    setTheme(savedTheme, false);
+    themeToggle.addEventListener("click", function() {
+      setTheme(rootElement.dataset.theme === "dark" ? "light" : "dark", true);
+    });
+    menuToggle.addEventListener("click", function() {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "打開導覽選單" : "關閉導覽選單");
+      mainMenu.classList.toggle("open", !isOpen);
+    });
+    mainMenu.querySelectorAll("a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "打開導覽選單");
+        mainMenu.classList.remove("open");
+      });
+    });
+
+    const chapterIds = ["overview", "before", "alliances", "war", "after", "continuity"];
+    const progressCount = document.getElementById("progress-count");
+    const progressBar = document.getElementById("course-progress-bar");
+    const progressTrack = document.getElementById("course-progress");
+    const progressCaption = document.getElementById("progress-caption");
+    const completedChapters = new Set();
+    try {
+      const savedChapters = JSON.parse(localStorage.getItem("france-history-visited") || "[]");
+      savedChapters.forEach(function(id) { if (chapterIds.includes(id)) completedChapters.add(id); });
+    } catch (error) { /* 瀏覽器不支援本地儲存時，進度仍可即時更新 */ }
+
+    function renderCourseProgress() {
+      const completed = completedChapters.size;
+      const percent = Math.round((completed / chapterIds.length) * 100);
+      progressCount.textContent = completed + " / " + chapterIds.length + " 章";
+      progressBar.style.width = percent + "%";
+      progressTrack.setAttribute("aria-valuenow", String(completed));
+      progressCaption.textContent = completed === chapterIds.length
+        ? "課程已完成。現在試着用自己的話講出這段歷史的因果與延續。"
+        : (completed ? "進度已自動保存；繼續探索下一個章節。" : "讀到每個章節時，這裡會自動記下進度。");
+    }
+
+    function saveChapterProgress() {
+      try { localStorage.setItem("france-history-visited", JSON.stringify(Array.from(completedChapters))); }
+      catch (error) { /* 無法保存時，當前頁面的進度仍會保留 */ }
+      renderCourseProgress();
+    }
+
+    renderCourseProgress();
+    document.getElementById("reset-progress").addEventListener("click", function() {
+      completedChapters.clear();
+      saveChapterProgress();
+      live.textContent = "學習進度已重設。";
+    });
+
+    if ("IntersectionObserver" in window) {
+      const chapterObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (!entry.isIntersecting || completedChapters.has(entry.target.id)) return;
+          completedChapters.add(entry.target.id);
+          saveChapterProgress();
+        });
+      }, { threshold: .28, rootMargin: "-8% 0px -12% 0px" });
+      chapterIds.forEach(function(id) {
+        const section = document.getElementById(id);
+        if (section) chapterObserver.observe(section);
+      });
+    }
+
+    const readingProgressBar = document.getElementById("reading-progress-bar");
+    function updateReadingProgress() {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const percent = scrollable > 0 ? Math.min(100, Math.max(0, window.scrollY / scrollable * 100)) : 0;
+      readingProgressBar.style.width = percent + "%";
+    }
+    window.addEventListener("scroll", updateReadingProgress, { passive: true });
+    window.addEventListener("resize", updateReadingProgress, { passive: true });
+    updateReadingProgress();
+
+    const topicFilter = document.getElementById("topic-filter");
+    const topicButtons = Array.from(topicFilter.querySelectorAll(".segment-button"));
+    const segmentIndicator = topicFilter.querySelector(".segment-indicator");
+    const topicCards = Array.from(document.querySelectorAll("#before-cards .content-card"));
+    const cardRail = document.getElementById("before-cards");
+    const previousCardButton = document.getElementById("before-prev");
+    const nextCardButton = document.getElementById("before-next");
+    let activeTopicButton = topicButtons[0];
+
+    function updateCarouselControls() {
+      const maxScroll = Math.max(0, cardRail.scrollWidth - cardRail.clientWidth);
+      previousCardButton.disabled = maxScroll < 2 || cardRail.scrollLeft < 2;
+      nextCardButton.disabled = maxScroll < 2 || cardRail.scrollLeft > maxScroll - 2;
+    }
+
+    function scrollCardRail(direction) {
+      const firstVisibleCard = topicCards.find(function(card) { return !card.hidden; });
+      if (!firstVisibleCard) return;
+      const gap = parseFloat(getComputedStyle(cardRail).columnGap) || 20;
+      cardRail.scrollBy({ left: direction * (firstVisibleCard.getBoundingClientRect().width + gap), behavior: "smooth" });
+    }
+
+    function moveSegmentIndicator(button) {
+      if (!button) return;
+      activeTopicButton = button;
+      segmentIndicator.style.width = button.offsetWidth + "px";
+      segmentIndicator.style.transform = "translateX(" + (button.offsetLeft - 2) + "px)";
+    }
+
+    topicButtons.forEach(function(button) {
+      button.addEventListener("click", function() {
+        const topic = button.dataset.filter;
+        topicButtons.forEach(function(item) {
+          item.setAttribute("aria-pressed", String(item === button));
+        });
+        topicCards.forEach(function(card) {
+          card.hidden = topic !== "all" && card.dataset.topic !== topic;
+        });
+        cardRail.scrollTo({ left: 0, behavior: "smooth" });
+        moveSegmentIndicator(button);
+        requestAnimationFrame(updateCarouselControls);
+      });
+    });
+    moveSegmentIndicator(activeTopicButton);
+    previousCardButton.addEventListener("click", function() { scrollCardRail(-1); });
+    nextCardButton.addEventListener("click", function() { scrollCardRail(1); });
+    cardRail.addEventListener("scroll", updateCarouselControls, { passive: true });
+    window.addEventListener("resize", function() {
+      moveSegmentIndicator(activeTopicButton);
+      updateCarouselControls();
+    });
+    updateCarouselControls();
+
+    const navLinks = Array.from(document.querySelectorAll(".sticky-nav a"));
+    const sections = navLinks.map(function(link) { return document.querySelector(link.getAttribute("href")); }).filter(Boolean);
+    const navIndicator = document.querySelector(".nav-indicator");
+
+    function moveNavIndicator(link) {
+      if (!link || !navIndicator) return;
+      navLinks.forEach(function(item) {
+        const active = item === link;
+        item.classList.toggle("active", active);
+        if (active) item.setAttribute("aria-current", "location");
+        else item.removeAttribute("aria-current");
+      });
+      if (link.classList.contains("nav-quiz") || link.getClientRects().length === 0) {
+        navIndicator.style.width = "0";
+        return;
+      }
+      navIndicator.style.width = link.offsetWidth + "px";
+      navIndicator.style.transform = "translateX(" + link.offsetLeft + "px)";
+    }
+
+    if (navLinks.length) moveNavIndicator(navLinks[0]);
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (!entry.isIntersecting) return;
+          const activeLink = navLinks.find(function(link) {
+            return link.getAttribute("href") === "#" + entry.target.id;
+          });
+          moveNavIndicator(activeLink);
+        });
+      }, { rootMargin: "-25% 0px -65% 0px" });
+      sections.forEach(function(section) { observer.observe(section); });
+    }
+
+    const revealTargets = document.querySelectorAll(
+      ".hero-copy, .hero-image, .hero-timeline, .section-heading, .timeline-item, .content-card, .signal-stat, .causal-step, .war-feature, .war-note, .rebuild-card, .peace-line, .compare-column, .quiz-shell"
+    );
+    revealTargets.forEach(function(element, index) {
+      element.setAttribute("data-reveal", "");
+      element.style.setProperty("--reveal-order", String(index % 4));
+    });
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if ("IntersectionObserver" in window && !reduceMotion) {
+      rootElement.classList.add("motion-ready");
+      const revealObserver = new IntersectionObserver(function(entries, observer) {
+        entries.forEach(function(entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -4% 0px" });
+      revealTargets.forEach(function(element) { revealObserver.observe(element); });
+    }
+  </script>
+</body>
+</html>
+
